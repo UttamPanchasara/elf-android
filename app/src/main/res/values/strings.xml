@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Square Repos</string>
+    <string name="screen_title">Square repositories</string>
+    <string name="error_generic">Something went wrong.</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_http">Server error (%1$d). Please try again.</string>
+    <string name="action_retry">Retry</string>
+    <string name="empty_list">No repositories found.</string>
+    <string name="cd_owner_avatar">Repository owner avatar</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="label_stars">%1$s stars</string>
+    <string name="label_forks">%1$s forks</string>
+    <string name="label_language">Language</string>
+    <string name="label_fork">Fork</string>
+    <string name="label_no_description">No description provided.</string>
+</resources>
